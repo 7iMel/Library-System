@@ -2,13 +2,17 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Book;
+use Illuminate\Http\Request;
 
 class BookController extends Controller
 {
     public function index()
     {
-        $books = Book::all();
-        return view('books.index', compact('books'));
+        $books = [
+            ['title' => 'Noli Me Tangere', 'author' => 'Jose Rizal'],
+            ['title' => 'Florante at Laura', 'author' => 'Francisco Balagtas'],
+        ];
+
+        return view('books.index', ['books' => $books]);
     }
 }

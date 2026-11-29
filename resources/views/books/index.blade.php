@@ -2,6 +2,6 @@
 
 <ul>
     @foreach ($books as $book)
-        <li>{{ $book->title }} by {{ $book->author }}</li>
+        <li>{{ $book['title'] }} by {{ $book['author'] }}</li>
     @endforeach
 </ul>
